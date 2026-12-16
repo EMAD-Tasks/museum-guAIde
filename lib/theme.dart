@@ -36,7 +36,7 @@ ThemeData buildTheme() {
     ),
     navigationBarTheme: NavigationBarThemeData(
       backgroundColor: C.cream,
-      indicatorColor: C.salmon.withOpacity(.5),
+      indicatorColor: C.salmon.withValues(alpha: .5),
     ),
     filledButtonTheme: FilledButtonThemeData(
       style: FilledButton.styleFrom(

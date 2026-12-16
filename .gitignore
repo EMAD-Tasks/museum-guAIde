@@ -6,7 +6,8 @@
 .buildlog/
 .history
 
-
+# Build
+build/
 
 # Flutter/Dart/Pub related
 **/doc/api/
@@ -14,6 +15,12 @@
 .flutter-plugins-dependencies
 .pub/
 
+# Android studio specific
+.idea/
 
 # Widget Preview related
 .widget_preview/
+
+# Environment variables
+.env
+supabase/.env
